@@ -1,0 +1,272 @@
+:root {
+  --olive: #495e57;
+  --yellow: #f4ce14;
+  --yellow-hover: #e2bd0b;
+  --surface: #edefee;
+  --card: #ffffff;
+  --text-dark: #333333;
+  --text-muted: #595959;
+  --error: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--surface);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header */
+.site-header {
+  background: var(--card);
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--olive);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  font-size: 1.15rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.nav-list a.active-link,
+.nav-list a:hover {
+  color: var(--olive);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Hero & Booking Grid */
+.booking-section {
+  padding: 2.5rem 0;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.hero-panel {
+  background: var(--olive);
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+.eyebrow {
+  color: var(--yellow);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.25rem;
+}
+
+.hero-panel h1 {
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 2.75rem;
+  line-height: 1.1;
+  color: var(--yellow);
+  margin: 0 0 1rem;
+}
+
+.highlights-list {
+  margin-top: 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.highlights-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Form Card */
+.booking-form,
+.confirmation-card {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.booking-form h2 {
+  margin-top: 0;
+  color: var(--olive);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 0.35rem;
+}
+
+input,
+select,
+textarea {
+  padding: 0.65rem 0.75rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid rgba(73, 94, 87, 0.25);
+  border-color: var(--olive);
+}
+
+.error-msg {
+  color: var(--error);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+.btn-primary {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--yellow);
+  color: var(--text-dark);
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--yellow-hover);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Confirmation */
+.confirmation-section {
+  padding: 3rem 0;
+}
+
+.confirmation-card {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.status-pill {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  font-weight: 700;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+
+.summary-list {
+  background: var(--surface);
+  padding: 1.25rem;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+
+.summary-list div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #dcdcdc;
+}
+
+.summary-list div:last-child {
+  border-bottom: none;
+}
+
+.summary-list dt {
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.summary-list dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.site-footer {
+  background: var(--olive);
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .booking-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
